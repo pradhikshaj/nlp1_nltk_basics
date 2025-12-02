@@ -1,2 +1,21 @@
-# nlp1_nltk_basics
-This program demonstrates basic usage of the NLTK library in Python. It imports the NLTK package, opens the NLTK Downloader UI to explore available corpora and models, uses the dir() function to list all modules and functions in NLTK, and includes simple Python examples using comparison operators and loops. 
+# Question 1: NLTK Basics (Jupyter Notebook)
+
+## Tasks Performed
+1. Import NLTK package
+2. Explore all available NLTK packages using the downloader UI
+3. Use `dir()` to list all functions and modules in NLTK
+4. Demonstrate comparison operators and looping in Python
+
+## Requirements
+- Python 3.x
+- NLTK
+
+Install:
+pip install nltk
+
+## How to Run
+Use Jupyter Notebook:
+jupyter notebook solution.ipynb
+
+Or run Python file:
+python solution.py
